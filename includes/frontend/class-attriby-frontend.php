@@ -36,7 +36,7 @@ final class Attriby_Frontend {
 	 *
 	 * @var string
 	 */
-	const TRACKER_URL = 'http://localhost:3000/tracker.js';
+	const TRACKER_URL = 'https://attriby.id/tracker.js';
 
 	/**
 	 * Single instance.
